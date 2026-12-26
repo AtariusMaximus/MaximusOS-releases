@@ -252,6 +252,8 @@ The letters of bulletin boards:
 The font is from "Unicode VGA font" (u_vga16.bdf), by way of Debian's console-setup. Of its letters,
 those of the old PCs (code page 437) are in vga-8x16.bin, 16 bytes for each. The two large
 arrowheads (codes 16 and 17) and the half blocks (codes 220 and 223) were drawn for MaximusOS.
+The upper half of Latin-1, from code 160 on, is in latin1-8x16.bin. There, the line at the top (code
+175) was drawn for MaximusOS.
 
 Copyright (c) 2000, 2001 by Dmitry Bolkhovityanov.  All Rights Reserved.
 
