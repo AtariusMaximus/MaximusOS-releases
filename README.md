@@ -2,7 +2,7 @@
 
 Files here are for MaximusOS itself, which fetches them when `updates on` is set. Each one is
 signed, and MaximusOS checks that before it installs anything. `newest.txt` says which one is
-the newest: 0.14.38.
+the newest: 0.14.39.
 
 `latest.txt` is the same for versions before 0.14.35.
 
