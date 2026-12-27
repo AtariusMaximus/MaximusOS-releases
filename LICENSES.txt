@@ -743,6 +743,7 @@ thin-vec 0.2.21, MIT OR Apache-2.0, https://github.com/mozilla/thin-vec
 thiserror 2.0.24, MIT OR Apache-2.0, https://github.com/dtolnay/thiserror
 typed-path 0.12.4, MIT OR Apache-2.0, https://github.com/chipsenkbeil/typed-path
 typed-path 0.12.4, MIT OR Apache-2.0, https://github.com/chipsenkbeil/typed-path
+typed-path 0.13.0, MIT OR Apache-2.0, https://github.com/chipsenkbeil/typed-path
 zmij 1.0.23, MIT, https://github.com/dtolnay/zmij
 
 Permission is hereby granted, free of charge, to any
@@ -1887,6 +1888,25 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+constant_time_eq 0.6.2, CC0-1.0 OR MIT-0 OR Apache-2.0, https://codeberg.org/cesarb/constant_time_eq
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
@@ -7573,6 +7593,7 @@ SOFTWARE.
 
 spin 0.9.9, MIT, https://github.com/mvdnes/spin-rs.git
 zip 8.6.0, MIT, https://github.com/zip-rs/zip2
+zip 9.10.1, MIT, https://github.com/zip-rs/zip2
 
 The MIT License (MIT)
 
