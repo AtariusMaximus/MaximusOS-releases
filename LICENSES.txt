@@ -341,14 +341,15 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 --------------------------------------------------------------------------------
 
 Some of the libraries below have the Mozilla Public License 2.0. Their source is at the addresses beside their names, and
-unchanged except for six of the browser: stylo, boa_ast, boa_engine, boa_gc, boa_parser, regress. This is what we change in stylo; what changes in the others is marked with "MaximusOS" in their source, and in browser/src/script/boa.patch:
+unchanged except for seven of the browser: stylo, blitz-dom, boa_ast, boa_engine, boa_gc, boa_parser, regress. This is what we change in stylo; what changes in the others is marked with "MaximusOS" in their source, and in the files boa.patch and blitz.patch in browser/src:
 
 #!/usr/bin/env bash
-# Makes copies of six libraries in target/ with small changes:
+# Makes copies of seven libraries in target/ with small changes:
 # - stylo has a type for the handle of a thread on Unix, Windows and in browsers, and none for others. Nothing asks for it
 #   here, but without the change it doesn't build for MaximusOS.
 # - boa_ast, boa_engine, boa_gc, boa_parser and regress run scripts. What changes there is in src/script/boa.patch: scripts that never end,
 #   go too deep or want too much memory get an error instead of ending the browser, and modules may come later.
+# - blitz-dom lays out pages. src/blitz.patch has what changes there: text beside a picture that comes later.
 # std/build.sh runs this before each build. By hand, it is only needed once before the tests, and after each change of the
 # patch. The license of stylo (MPL-2.0) wants such changes to be public. LICENSES.txt describes them, see licenses.py.
 set -euo pipefail
@@ -373,6 +374,14 @@ if ! is_done stylo "$version"; then
     sed -i 's/target_arch = "wasm32"/any(target_arch = "wasm32", target_os = "zkvm")/' "$file"
     grep -q zkvm "$file" # or that library has changed
     done_with stylo "$version" "$version"
+fi
+
+version=0.3.0-beta.8
+mark="$version $(sha256sum src/blitz.patch | cut -c1-16)"
+if ! is_done blitz-dom "$mark"; then
+    get blitz-dom "$version"
+    patch -s -p1 -d target/get < src/blitz.patch
+    done_with blitz-dom "$version" "$mark"
 fi
 
 version=0.22.0
