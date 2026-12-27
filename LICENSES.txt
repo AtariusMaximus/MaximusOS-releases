@@ -455,7 +455,8 @@ unchanged except for seven of the browser: stylo, blitz-dom, boa_ast, boa_engine
 #   here, but without the change it doesn't build for MaximusOS.
 # - boa_ast, boa_engine, boa_gc, boa_parser and regress run scripts. What changes there is in src/script/boa.patch: scripts that never end,
 #   go too deep or want too much memory get an error instead of ending the browser, and modules may come later.
-# - blitz-dom lays out pages. src/blitz.patch has what changes there: text beside a picture that comes later.
+# - blitz-dom lays out pages. src/blitz.patch has what changes there: text beside a picture that comes later, the size of table
+#   cells and text fields, drawings in other files, scrolling to what is placed by itself, and pages inside of others.
 # std/build.sh runs this before each build. By hand, it is only needed once before the tests, and after each change of the
 # patch. The license of stylo (MPL-2.0) wants such changes to be public. LICENSES.txt describes them, see licenses.py.
 set -euo pipefail
